@@ -1,0 +1,30 @@
+# Secrets and local data â€” never commit
+.env
+.env.*
+.secret
+*.pem
+*.key
+private-key*
+public-key*
+
+# Runtime data
+data/
+workspaces/
+backups/
+logs/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
